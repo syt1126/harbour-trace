@@ -1,0 +1,48 @@
+{
+  "model": "Qwen3.5-4B · Q4_K_M",
+  "note": "HARBOUR 6 | Analyst handoff | As of 2026-12-14T09:00:00Z\nTotal 100.00%. One-way turnover 12.50%.\nH01 Cedar Transit weighs 22.50% per R001.\nH02 Jade Networks weighs 19.50% per R002.\nH03 Tideway Power weighs 19.00% per R008.\nH04 Iris Logistics weighs 15.50% per R004.\nH05 Lumen Foods weighs 12.50% per R009.\nH06 Northbay Retail weighs 0.00% per R006.\nH07 Kestrel Cloud weighs 11.00% per R007.",
+  "draft": {
+    "as_of": "2026-12-14T09:00:00Z",
+    "total_bps": 10000,
+    "turnover_bps": 1250,
+    "claims": [
+      {
+        "id": "H01",
+        "source": "R001",
+        "weight_bps": 2250
+      },
+      {
+        "id": "H02",
+        "source": "R002",
+        "weight_bps": 1950
+      },
+      {
+        "id": "H03",
+        "source": "R008",
+        "weight_bps": 1900
+      },
+      {
+        "id": "H04",
+        "source": "R004",
+        "weight_bps": 1550
+      },
+      {
+        "id": "H05",
+        "source": "R009",
+        "weight_bps": 1250
+      },
+      {
+        "id": "H06",
+        "source": "R006",
+        "weight_bps": 0
+      },
+      {
+        "id": "H07",
+        "source": "R007",
+        "weight_bps": 1100
+      }
+    ]
+  },
+  "engine": "llama.cpp · CPU",
+  "seconds": 45.08
+}

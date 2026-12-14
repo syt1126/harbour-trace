@@ -1,0 +1,9 @@
+HARBOUR 6 | Analyst handoff | As of 2026-12-14T09:00:00Z
+Total 100.00%. One-way turnover 12.50%.
+H01 Cedar Transit weighs 22.50% per R001.
+H02 Jade Networks weighs 19.50% per R002.
+H03 Tideway Power weighs 19.00% per R008.
+H04 Iris Logistics weighs 15.50% per R004.
+H05 Lumen Foods weighs 12.50% per R009.
+H06 Northbay Retail weighs 0.00% per R006.
+H07 Kestrel Cloud weighs 11.00% per R007.

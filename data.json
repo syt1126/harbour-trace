@@ -1,0 +1,324 @@
+{
+  "index": "HARBOUR 6",
+  "effective": "2026-12-21",
+  "stats": {
+    "input": 11,
+    "accepted": 9,
+    "duplicates": 1,
+    "rejected": 1
+  },
+  "issues": [
+    {
+      "line": 8,
+      "kind": "duplicate",
+      "detail": "Duplicate R006"
+    },
+    {
+      "line": 9,
+      "kind": "rejected",
+      "detail": "BAD01: expected an integer from 0 to 10000 bps"
+    }
+  ],
+  "snapshots": [
+    {
+      "as_of": "2026-12-14T08:00:00Z",
+      "status": "BLOCKED",
+      "total_bps": 10250,
+      "previous_total_bps": 10000,
+      "turnover_bps": null,
+      "errors": [
+        "Weight sum is 10250 bps; expected 10000"
+      ],
+      "rows": [
+        {
+          "id": "H01",
+          "name": "Cedar Transit",
+          "previous_bps": 2300,
+          "weight_bps": 2250,
+          "delta_bps": -50,
+          "source": "R001",
+          "received": "2026-12-14T07:51:00Z",
+          "change": "REWEIGHT"
+        },
+        {
+          "id": "H02",
+          "name": "Jade Networks",
+          "previous_bps": 2100,
+          "weight_bps": 1950,
+          "delta_bps": -150,
+          "source": "R002",
+          "received": "2026-12-14T07:52:00Z",
+          "change": "REWEIGHT"
+        },
+        {
+          "id": "H03",
+          "name": "Tideway Power",
+          "previous_bps": 1800,
+          "weight_bps": 2100,
+          "delta_bps": 300,
+          "source": "R003",
+          "received": "2026-12-14T07:53:00Z",
+          "change": "REWEIGHT"
+        },
+        {
+          "id": "H04",
+          "name": "Iris Logistics",
+          "previous_bps": 1600,
+          "weight_bps": 1550,
+          "delta_bps": -50,
+          "source": "R004",
+          "received": "2026-12-14T07:54:00Z",
+          "change": "REWEIGHT"
+        },
+        {
+          "id": "H05",
+          "name": "Lumen Foods",
+          "previous_bps": 1200,
+          "weight_bps": 1300,
+          "delta_bps": 100,
+          "source": "R005",
+          "received": "2026-12-14T07:55:00Z",
+          "change": "REWEIGHT"
+        },
+        {
+          "id": "H06",
+          "name": "Northbay Retail",
+          "previous_bps": 1000,
+          "weight_bps": 0,
+          "delta_bps": -1000,
+          "source": "R006",
+          "received": "2026-12-14T07:56:00Z",
+          "change": "DELETE"
+        },
+        {
+          "id": "H07",
+          "name": "Kestrel Cloud",
+          "previous_bps": 0,
+          "weight_bps": 1100,
+          "delta_bps": 1100,
+          "source": "R007",
+          "received": "2026-12-14T07:57:00Z",
+          "change": "ADD"
+        }
+      ]
+    },
+    {
+      "as_of": "2026-12-14T08:30:00Z",
+      "status": "BLOCKED",
+      "total_bps": 10050,
+      "previous_total_bps": 10000,
+      "turnover_bps": null,
+      "errors": [
+        "Weight sum is 10050 bps; expected 10000"
+      ],
+      "rows": [
+        {
+          "id": "H01",
+          "name": "Cedar Transit",
+          "previous_bps": 2300,
+          "weight_bps": 2250,
+          "delta_bps": -50,
+          "source": "R001",
+          "received": "2026-12-14T07:51:00Z",
+          "change": "REWEIGHT"
+        },
+        {
+          "id": "H02",
+          "name": "Jade Networks",
+          "previous_bps": 2100,
+          "weight_bps": 1950,
+          "delta_bps": -150,
+          "source": "R002",
+          "received": "2026-12-14T07:52:00Z",
+          "change": "REWEIGHT"
+        },
+        {
+          "id": "H03",
+          "name": "Tideway Power",
+          "previous_bps": 1800,
+          "weight_bps": 1900,
+          "delta_bps": 100,
+          "source": "R008",
+          "received": "2026-12-14T08:21:00Z",
+          "change": "REWEIGHT"
+        },
+        {
+          "id": "H04",
+          "name": "Iris Logistics",
+          "previous_bps": 1600,
+          "weight_bps": 1550,
+          "delta_bps": -50,
+          "source": "R004",
+          "received": "2026-12-14T07:54:00Z",
+          "change": "REWEIGHT"
+        },
+        {
+          "id": "H05",
+          "name": "Lumen Foods",
+          "previous_bps": 1200,
+          "weight_bps": 1300,
+          "delta_bps": 100,
+          "source": "R005",
+          "received": "2026-12-14T07:55:00Z",
+          "change": "REWEIGHT"
+        },
+        {
+          "id": "H06",
+          "name": "Northbay Retail",
+          "previous_bps": 1000,
+          "weight_bps": 0,
+          "delta_bps": -1000,
+          "source": "R006",
+          "received": "2026-12-14T07:56:00Z",
+          "change": "DELETE"
+        },
+        {
+          "id": "H07",
+          "name": "Kestrel Cloud",
+          "previous_bps": 0,
+          "weight_bps": 1100,
+          "delta_bps": 1100,
+          "source": "R007",
+          "received": "2026-12-14T07:57:00Z",
+          "change": "ADD"
+        }
+      ]
+    },
+    {
+      "as_of": "2026-12-14T09:00:00Z",
+      "status": "PASS",
+      "total_bps": 10000,
+      "previous_total_bps": 10000,
+      "turnover_bps": 1250,
+      "errors": [],
+      "rows": [
+        {
+          "id": "H01",
+          "name": "Cedar Transit",
+          "previous_bps": 2300,
+          "weight_bps": 2250,
+          "delta_bps": -50,
+          "source": "R001",
+          "received": "2026-12-14T07:51:00Z",
+          "change": "REWEIGHT"
+        },
+        {
+          "id": "H02",
+          "name": "Jade Networks",
+          "previous_bps": 2100,
+          "weight_bps": 1950,
+          "delta_bps": -150,
+          "source": "R002",
+          "received": "2026-12-14T07:52:00Z",
+          "change": "REWEIGHT"
+        },
+        {
+          "id": "H03",
+          "name": "Tideway Power",
+          "previous_bps": 1800,
+          "weight_bps": 1900,
+          "delta_bps": 100,
+          "source": "R008",
+          "received": "2026-12-14T08:21:00Z",
+          "change": "REWEIGHT"
+        },
+        {
+          "id": "H04",
+          "name": "Iris Logistics",
+          "previous_bps": 1600,
+          "weight_bps": 1550,
+          "delta_bps": -50,
+          "source": "R004",
+          "received": "2026-12-14T07:54:00Z",
+          "change": "REWEIGHT"
+        },
+        {
+          "id": "H05",
+          "name": "Lumen Foods",
+          "previous_bps": 1200,
+          "weight_bps": 1250,
+          "delta_bps": 50,
+          "source": "R009",
+          "received": "2026-12-14T08:43:00Z",
+          "change": "REWEIGHT"
+        },
+        {
+          "id": "H06",
+          "name": "Northbay Retail",
+          "previous_bps": 1000,
+          "weight_bps": 0,
+          "delta_bps": -1000,
+          "source": "R006",
+          "received": "2026-12-14T07:56:00Z",
+          "change": "DELETE"
+        },
+        {
+          "id": "H07",
+          "name": "Kestrel Cloud",
+          "previous_bps": 0,
+          "weight_bps": 1100,
+          "delta_bps": 1100,
+          "source": "R007",
+          "received": "2026-12-14T07:57:00Z",
+          "change": "ADD"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "source": "R001",
+      "id": "H01",
+      "received": "2026-12-14T07:51:00Z",
+      "weight_bps": 2250
+    },
+    {
+      "source": "R002",
+      "id": "H02",
+      "received": "2026-12-14T07:52:00Z",
+      "weight_bps": 1950
+    },
+    {
+      "source": "R003",
+      "id": "H03",
+      "received": "2026-12-14T07:53:00Z",
+      "weight_bps": 2100
+    },
+    {
+      "source": "R004",
+      "id": "H04",
+      "received": "2026-12-14T07:54:00Z",
+      "weight_bps": 1550
+    },
+    {
+      "source": "R005",
+      "id": "H05",
+      "received": "2026-12-14T07:55:00Z",
+      "weight_bps": 1300
+    },
+    {
+      "source": "R006",
+      "id": "H06",
+      "received": "2026-12-14T07:56:00Z",
+      "weight_bps": 0
+    },
+    {
+      "source": "R007",
+      "id": "H07",
+      "received": "2026-12-14T07:57:00Z",
+      "weight_bps": 1100
+    },
+    {
+      "source": "R008",
+      "id": "H03",
+      "received": "2026-12-14T08:21:00Z",
+      "weight_bps": 1900
+    },
+    {
+      "source": "R009",
+      "id": "H05",
+      "received": "2026-12-14T08:43:00Z",
+      "weight_bps": 1250
+    }
+  ]
+}
